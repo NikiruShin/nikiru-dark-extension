@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Moonlit Nikiru</title>
+  <style>
+    body {
+      width: 180px;
+      padding: 12px;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: #f0f0f0;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+      margin: 8px;
+    }
+    #status {
+      margin-top: 10px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <h3>Moonlit Nikiru</h3>
+  
+  <label for="brightness">Brightness: <span id="brightnessValue">90</span>%</label>
+  <input type="range" id="brightness" min="50" max="150" value="90" step="5">
+  
+  <button id="toggle">Toggle Dark Mode</button>
+  <div id="status">Dark Mode: OFF</div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
